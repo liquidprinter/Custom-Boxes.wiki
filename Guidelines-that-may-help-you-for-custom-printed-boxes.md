@@ -1,4 +1,5 @@
 Boxes that are customized according to our desire and then they are printed to exhibit the complete information regarding that product are generally called as [Custom Printed Boxes](http://www.liquidprinter.com/custom-boxes.html). They are conveniently available in both local and international market and via web access as well. These boxes have multiple of colors choice, design, type and shape that can be choose to order for the customization. 
+
 •	Why there is a need to print the box?
 i.	In order to advertise and promote your brand there is a great need to print it on your box that is visible to your buyers.
 ii.	It is a professional and unique way to raise your customer excitement about the product. 
@@ -10,4 +11,5 @@ People think that addition of print will add more expense on your packaging. Cer
 •	Worry about your order?
 No need to worry about the time frame of your product delivery. After the approval of your design that is the main thing, usually it does not take more than 3-5 working days to deliver them.
 •	Confuse what to choose for art design, what category is the best fit?
+
 Prepress processes recheck the uploaded files for the required correction and approval of the order. Online blogs are there for your ease. You can create your own design, art frame and then you can attach your files on that specific web. Any required amendment and edition will be discuss with you to meet your standards and needs of the box and then it will begin to process your order to reach you sooner.
