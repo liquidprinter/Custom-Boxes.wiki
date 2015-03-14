@@ -1,9 +1,13 @@
 Boxes that are customized according to our desire and then they are printed to exhibit the complete information regarding that product are generally called as [Custom Printed Boxes](http://www.liquidprinter.com/custom-boxes.html). They are conveniently available in both local and international market and via web access as well. These boxes have multiple of colors choice, design, type and shape that can be choose to order for the customization. 
 
 •	Why there is a need to print the box?
+
 i.	In order to advertise and promote your brand there is a great need to print it on your box that is visible to your buyers.
+
 ii.	It is a professional and unique way to raise your customer excitement about the product. 
+
 iii.	Customers find several information’s on the box like website, URL, contact number, address that are helpful for them to re-order the stuff more in future.
+
 iv.	Packaging boxes have the technical information printed on them that are the main source to generate customer loyalty. Product details like ingredients, sources, instructions, precautions, guidelines, product weight, parts list and many more information related to the specific product. This information takes key part to gain customer’s satisfaction. Product is unseen but this print on packaging box will allow your clients to buy them and telling them much more that could be told by the product itself. 
 
 •	Should we keep some extra budget as well for the printing purpose other than the budget of box?
